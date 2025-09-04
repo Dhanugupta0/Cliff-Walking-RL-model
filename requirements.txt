@@ -1,0 +1,5 @@
+gymnasium
+numpy
+pandas
+gymnasium[toy-text]
+opencv-python
